@@ -399,12 +399,12 @@ __metadata:
 
 "@loupedeck/core@patch:@loupedeck/core@npm%3A2.2.2#~/.yarn/patches/@loupedeck-core-npm-2.2.2-a5673b257f.patch":
   version: 2.2.2
-  resolution: "@loupedeck/core@patch:@loupedeck/core@npm%3A2.2.2#~/.yarn/patches/@loupedeck-core-npm-2.2.2-a5673b257f.patch::version=2.2.2&hash=121e97"
+  resolution: "@loupedeck/core@patch:@loupedeck/core@npm%3A2.2.2#~/.yarn/patches/@loupedeck-core-npm-2.2.2-a5673b257f.patch::version=2.2.2&hash=6ae9e8"
   dependencies:
     eventemitter3: "npm:^5.0.1"
     p-queue: "npm:^8.1.1"
     tslib: "npm:^2.8.1"
-  checksum: 10c0/2bcfaf974a27ce3f039a4eaa550bb9c8829f08defdb229bf702ca94d112f537e0d0c282f6caea6e7361678a2cf9cd7bf9cfe3995140116a288ac4a8ef5352b53
+  checksum: 10c0/08b925e0c35818221636e231d084501397620e92f224c5f75763c43677848e2cb4bc294a62d5804a22a7e497175d40a7190e8f3b4d1190de046b6e8682fd62fa
   languageName: node
   linkType: hard
 
@@ -421,12 +421,12 @@ __metadata:
 
 "@loupedeck/node@patch:@loupedeck/node@npm%3A2.2.2#~/.yarn/patches/@loupedeck-node-npm-2.2.2-95af3d9011.patch":
   version: 2.2.2
-  resolution: "@loupedeck/node@patch:@loupedeck/node@npm%3A2.2.2#~/.yarn/patches/@loupedeck-node-npm-2.2.2-95af3d9011.patch::version=2.2.2&hash=25b8f7"
+  resolution: "@loupedeck/node@patch:@loupedeck/node@npm%3A2.2.2#~/.yarn/patches/@loupedeck-node-npm-2.2.2-95af3d9011.patch::version=2.2.2&hash=3df625"
   dependencies:
     "@loupedeck/core": "npm:2.2.2"
     serialport: "npm:^13.0.0"
     tslib: "npm:^2.8.1"
-  checksum: 10c0/fadae5f94242914fc78b2d262cc711478af175257599292dc96e26117f2e4a2631c321255276eebe4e3d9febc2fba6c14d210908f89e7ebb4c5f5d80e9facff4
+  checksum: 10c0/88f278973b5066f56704c8a7d475be24a01e9a11681c04deb187ee12b4549083f619fce82724f37c9e2c3ff7a3205c186270e11450796f80b3341321f4a845f6
   languageName: node
   linkType: hard
 
